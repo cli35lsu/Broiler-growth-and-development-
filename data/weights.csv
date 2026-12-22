@@ -1,0 +1,1681 @@
+"bird","pen","program","sex","day","weight_g"
+"B001",1,"Full feed","Female",0,41
+"B001",1,"Full feed","Female",7,179
+"B001",1,"Full feed","Female",14,462
+"B001",1,"Full feed","Female",21,914
+"B001",1,"Full feed","Female",28,1491
+"B001",1,"Full feed","Female",35,2141
+"B001",1,"Full feed","Female",42,2777
+"B002",1,"Full feed","Male",0,42
+"B002",1,"Full feed","Male",7,186
+"B002",1,"Full feed","Male",14,485
+"B002",1,"Full feed","Male",21,950
+"B002",1,"Full feed","Male",28,1600
+"B002",1,"Full feed","Male",35,2295
+"B002",1,"Full feed","Male",42,3064
+"B003",1,"Full feed","Female",0,42
+"B003",1,"Full feed","Female",7,172
+"B003",1,"Full feed","Female",14,491
+"B003",1,"Full feed","Female",21,937
+"B003",1,"Full feed","Female",28,1598
+"B003",1,"Full feed","Female",35,2356
+"B003",1,"Full feed","Female",42,3012
+"B004",1,"Full feed","Male",0,43
+"B004",1,"Full feed","Male",7,193
+"B004",1,"Full feed","Male",14,502
+"B004",1,"Full feed","Male",21,1010
+"B004",1,"Full feed","Male",28,1709
+"B004",1,"Full feed","Male",35,2348
+"B004",1,"Full feed","Male",42,3037
+"B005",1,"Full feed","Female",0,40
+"B005",1,"Full feed","Female",7,167
+"B005",1,"Full feed","Female",14,435
+"B005",1,"Full feed","Female",21,849
+"B005",1,"Full feed","Female",28,1372
+"B005",1,"Full feed","Female",35,2016
+"B005",1,"Full feed","Female",42,2625
+"B006",1,"Full feed","Male",0,43
+"B006",1,"Full feed","Male",7,194
+"B006",1,"Full feed","Male",14,507
+"B006",1,"Full feed","Male",21,1027
+"B006",1,"Full feed","Male",28,1706
+"B006",1,"Full feed","Male",35,2479
+"B006",1,"Full feed","Male",42,3223
+"B007",1,"Full feed","Female",0,42
+"B007",1,"Full feed","Female",7,179
+"B007",1,"Full feed","Female",14,473
+"B007",1,"Full feed","Female",21,935
+"B007",1,"Full feed","Female",28,1571
+"B007",1,"Full feed","Female",35,2245
+"B007",1,"Full feed","Female",42,2951
+"B008",1,"Full feed","Male",0,42
+"B008",1,"Full feed","Male",7,191
+"B008",1,"Full feed","Male",14,512
+"B008",1,"Full feed","Male",21,1011
+"B008",1,"Full feed","Male",28,1714
+"B008",1,"Full feed","Male",35,2484
+"B008",1,"Full feed","Male",42,3167
+"B009",1,"Full feed","Female",0,38
+"B009",1,"Full feed","Female",7,153
+"B009",1,"Full feed","Female",14,395
+"B009",1,"Full feed","Female",21,770
+"B009",1,"Full feed","Female",28,1257
+"B009",1,"Full feed","Female",35,1806
+"B009",1,"Full feed","Female",42,2313
+"B010",1,"Full feed","Male",0,42
+"B010",1,"Full feed","Male",7,185
+"B010",1,"Full feed","Male",14,487
+"B010",1,"Full feed","Male",21,954
+"B010",1,"Full feed","Male",28,1581
+"B010",1,"Full feed","Male",35,2291
+"B010",1,"Full feed","Male",42,3065
+"B011",1,"Full feed","Female",0,43
+"B011",1,"Full feed","Female",7,181
+"B011",1,"Full feed","Female",14,464
+"B011",1,"Full feed","Female",21,936
+"B011",1,"Full feed","Female",28,1503
+"B011",1,"Full feed","Female",35,2254
+"B011",1,"Full feed","Female",42,2910
+"B012",1,"Full feed","Male",0,45
+"B012",1,"Full feed","Male",7,191
+"B012",1,"Full feed","Male",14,520
+"B012",1,"Full feed","Male",21,1060
+"B012",1,"Full feed","Male",28,1740
+"B012",1,"Full feed","Male",35,2462
+"B012",1,"Full feed","Male",42,3247
+"B013",2,"Full feed","Female",0,40
+"B013",2,"Full feed","Female",7,166
+"B013",2,"Full feed","Female",14,430
+"B013",2,"Full feed","Female",21,809
+"B013",2,"Full feed","Female",28,1351
+"B013",2,"Full feed","Female",35,1945
+"B013",2,"Full feed","Female",42,2503
+"B014",2,"Full feed","Male",0,43
+"B014",2,"Full feed","Male",7,183
+"B014",2,"Full feed","Male",14,495
+"B014",2,"Full feed","Male",21,1012
+"B014",2,"Full feed","Male",28,1652
+"B014",2,"Full feed","Male",35,2322
+"B014",2,"Full feed","Male",42,3051
+"B015",2,"Full feed","Female",0,38
+"B015",2,"Full feed","Female",7,152
+"B015",2,"Full feed","Female",14,391
+"B015",2,"Full feed","Female",21,707
+"B015",2,"Full feed","Female",28,1182
+"B015",2,"Full feed","Female",35,1672
+"B015",2,"Full feed","Female",42,2136
+"B016",2,"Full feed","Male",0,44
+"B016",2,"Full feed","Male",7,196
+"B016",2,"Full feed","Male",14,537
+"B016",2,"Full feed","Male",21,1151
+"B016",2,"Full feed","Male",28,1854
+"B016",2,"Full feed","Male",35,2538
+"B016",2,"Full feed","Male",42,3478
+"B017",2,"Full feed","Female",0,41
+"B017",2,"Full feed","Female",7,178
+"B017",2,"Full feed","Female",14,460
+"B017",2,"Full feed","Female",21,914
+"B017",2,"Full feed","Female",28,1462
+"B017",2,"Full feed","Female",35,2248
+"B017",2,"Full feed","Female",42,2948
+"B018",2,"Full feed","Male",0,43
+"B018",2,"Full feed","Male",7,182
+"B018",2,"Full feed","Male",14,497
+"B018",2,"Full feed","Male",21,1023
+"B018",2,"Full feed","Male",28,1626
+"B018",2,"Full feed","Male",35,2396
+"B018",2,"Full feed","Male",42,3024
+"B019",2,"Full feed","Female",0,41
+"B019",2,"Full feed","Female",7,172
+"B019",2,"Full feed","Female",14,454
+"B019",2,"Full feed","Female",21,930
+"B019",2,"Full feed","Female",28,1494
+"B019",2,"Full feed","Female",35,2113
+"B019",2,"Full feed","Female",42,2764
+"B020",2,"Full feed","Male",0,42
+"B020",2,"Full feed","Male",7,186
+"B020",2,"Full feed","Male",14,488
+"B020",2,"Full feed","Male",21,969
+"B020",2,"Full feed","Male",28,1544
+"B020",2,"Full feed","Male",35,2288
+"B020",2,"Full feed","Male",42,2993
+"B021",2,"Full feed","Female",0,39
+"B021",2,"Full feed","Female",7,177
+"B021",2,"Full feed","Female",14,431
+"B021",2,"Full feed","Female",21,850
+"B021",2,"Full feed","Female",28,1430
+"B021",2,"Full feed","Female",35,2058
+"B021",2,"Full feed","Female",42,2710
+"B022",2,"Full feed","Male",0,46
+"B022",2,"Full feed","Male",7,191
+"B022",2,"Full feed","Male",14,564
+"B022",2,"Full feed","Male",21,1142
+"B022",2,"Full feed","Male",28,1834
+"B022",2,"Full feed","Male",35,2679
+"B022",2,"Full feed","Male",42,3453
+"B023",2,"Full feed","Female",0,42
+"B023",2,"Full feed","Female",7,177
+"B023",2,"Full feed","Female",14,456
+"B023",2,"Full feed","Female",21,953
+"B023",2,"Full feed","Female",28,1565
+"B023",2,"Full feed","Female",35,2215
+"B023",2,"Full feed","Female",42,2819
+"B024",2,"Full feed","Male",0,41
+"B024",2,"Full feed","Male",7,165
+"B024",2,"Full feed","Male",14,433
+"B024",2,"Full feed","Male",21,861
+"B024",2,"Full feed","Male",28,1409
+"B024",2,"Full feed","Male",35,2014
+"B024",2,"Full feed","Male",42,2599
+"B025",3,"Full feed","Female",0,42
+"B025",3,"Full feed","Female",7,184
+"B025",3,"Full feed","Female",14,494
+"B025",3,"Full feed","Female",21,951
+"B025",3,"Full feed","Female",28,1553
+"B025",3,"Full feed","Female",35,2328
+"B025",3,"Full feed","Female",42,2978
+"B026",3,"Full feed","Male",0,43
+"B026",3,"Full feed","Male",7,193
+"B026",3,"Full feed","Male",14,497
+"B026",3,"Full feed","Male",21,1035
+"B026",3,"Full feed","Male",28,1632
+"B026",3,"Full feed","Male",35,2333
+"B026",3,"Full feed","Male",42,3257
+"B027",3,"Full feed","Female",0,41
+"B027",3,"Full feed","Female",7,172
+"B027",3,"Full feed","Female",14,461
+"B027",3,"Full feed","Female",21,936
+"B027",3,"Full feed","Female",28,1519
+"B027",3,"Full feed","Female",35,2171
+"B027",3,"Full feed","Female",42,2762
+"B028",3,"Full feed","Male",0,45
+"B028",3,"Full feed","Male",7,183
+"B028",3,"Full feed","Male",14,514
+"B028",3,"Full feed","Male",21,1003
+"B028",3,"Full feed","Male",28,1654
+"B028",3,"Full feed","Male",35,2463
+"B028",3,"Full feed","Male",42,3202
+"B029",3,"Full feed","Female",0,41
+"B029",3,"Full feed","Female",7,180
+"B029",3,"Full feed","Female",14,494
+"B029",3,"Full feed","Female",21,966
+"B029",3,"Full feed","Female",28,1575
+"B029",3,"Full feed","Female",35,2275
+"B029",3,"Full feed","Female",42,3010
+"B030",3,"Full feed","Male",0,42
+"B030",3,"Full feed","Male",7,187
+"B030",3,"Full feed","Male",14,514
+"B030",3,"Full feed","Male",21,1025
+"B030",3,"Full feed","Male",28,1699
+"B030",3,"Full feed","Male",35,2434
+"B030",3,"Full feed","Male",42,3167
+"B031",3,"Full feed","Female",0,42
+"B031",3,"Full feed","Female",7,181
+"B031",3,"Full feed","Female",14,461
+"B031",3,"Full feed","Female",21,908
+"B031",3,"Full feed","Female",28,1509
+"B031",3,"Full feed","Female",35,2190
+"B031",3,"Full feed","Female",42,2796
+"B032",3,"Full feed","Male",0,43
+"B032",3,"Full feed","Male",7,184
+"B032",3,"Full feed","Male",14,490
+"B032",3,"Full feed","Male",21,1031
+"B032",3,"Full feed","Male",28,1647
+"B032",3,"Full feed","Male",35,2358
+"B032",3,"Full feed","Male",42,3202
+"B033",3,"Full feed","Female",0,42
+"B033",3,"Full feed","Female",7,191
+"B033",3,"Full feed","Female",14,498
+"B033",3,"Full feed","Female",21,991
+"B033",3,"Full feed","Female",28,1602
+"B033",3,"Full feed","Female",35,2349
+"B033",3,"Full feed","Female",42,3150
+"B034",3,"Full feed","Male",0,43
+"B034",3,"Full feed","Male",7,196
+"B034",3,"Full feed","Male",14,538
+"B034",3,"Full feed","Male",21,1078
+"B034",3,"Full feed","Male",28,1738
+"B034",3,"Full feed","Male",35,2591
+"B034",3,"Full feed","Male",42,3278
+"B035",3,"Full feed","Female",0,41
+"B035",3,"Full feed","Female",7,171
+"B035",3,"Full feed","Female",14,465
+"B035",3,"Full feed","Female",21,918
+"B035",3,"Full feed","Female",28,1471
+"B035",3,"Full feed","Female",35,2240
+"B035",3,"Full feed","Female",42,2800
+"B036",3,"Full feed","Male",0,44
+"B036",3,"Full feed","Male",7,201
+"B036",3,"Full feed","Male",14,560
+"B036",3,"Full feed","Male",21,1115
+"B036",3,"Full feed","Male",28,1863
+"B036",3,"Full feed","Male",35,2721
+"B036",3,"Full feed","Male",42,3470
+"B037",4,"Limited early feed","Female",0,42
+"B037",4,"Limited early feed","Female",7,169
+"B037",4,"Limited early feed","Female",14,397
+"B037",4,"Limited early feed","Female",21,748
+"B037",4,"Limited early feed","Female",28,1313
+"B037",4,"Limited early feed","Female",35,1958
+"B037",4,"Limited early feed","Female",42,2604
+"B038",4,"Limited early feed","Male",0,43
+"B038",4,"Limited early feed","Male",7,175
+"B038",4,"Limited early feed","Male",14,419
+"B038",4,"Limited early feed","Male",21,761
+"B038",4,"Limited early feed","Male",28,1349
+"B038",4,"Limited early feed","Male",35,1970
+"B038",4,"Limited early feed","Male",42,2815
+"B039",4,"Limited early feed","Female",0,42
+"B039",4,"Limited early feed","Female",7,172
+"B039",4,"Limited early feed","Female",14,396
+"B039",4,"Limited early feed","Female",21,773
+"B039",4,"Limited early feed","Female",28,1315
+"B039",4,"Limited early feed","Female",35,1902
+"B039",4,"Limited early feed","Female",42,2654
+"B040",4,"Limited early feed","Male",0,41
+"B040",4,"Limited early feed","Male",7,173
+"B040",4,"Limited early feed","Male",14,412
+"B040",4,"Limited early feed","Male",21,761
+"B040",4,"Limited early feed","Male",28,1293
+"B040",4,"Limited early feed","Male",35,2013
+"B040",4,"Limited early feed","Male",42,2720
+"B041",4,"Limited early feed","Female",0,41
+"B041",4,"Limited early feed","Female",7,181
+"B041",4,"Limited early feed","Female",14,413
+"B041",4,"Limited early feed","Female",21,786
+"B041",4,"Limited early feed","Female",28,1331
+"B041",4,"Limited early feed","Female",35,2054
+"B041",4,"Limited early feed","Female",42,2669
+"B042",4,"Limited early feed","Male",0,45
+"B042",4,"Limited early feed","Male",7,200
+"B042",4,"Limited early feed","Male",14,475
+"B042",4,"Limited early feed","Male",21,878
+"B042",4,"Limited early feed","Male",28,1562
+"B042",4,"Limited early feed","Male",35,2364
+"B042",4,"Limited early feed","Male",42,3130
+"B043",4,"Limited early feed","Female",0,43
+"B043",4,"Limited early feed","Female",7,178
+"B043",4,"Limited early feed","Female",14,435
+"B043",4,"Limited early feed","Female",21,789
+"B043",4,"Limited early feed","Female",28,1415
+"B043",4,"Limited early feed","Female",35,2204
+"B043",4,"Limited early feed","Female",42,2907
+"B044",4,"Limited early feed","Male",0,42
+"B044",4,"Limited early feed","Male",7,180
+"B044",4,"Limited early feed","Male",14,410
+"B044",4,"Limited early feed","Male",21,747
+"B044",4,"Limited early feed","Male",28,1377
+"B044",4,"Limited early feed","Male",35,2111
+"B044",4,"Limited early feed","Male",42,2764
+"B045",4,"Limited early feed","Female",0,40
+"B045",4,"Limited early feed","Female",7,171
+"B045",4,"Limited early feed","Female",14,388
+"B045",4,"Limited early feed","Female",21,702
+"B045",4,"Limited early feed","Female",28,1229
+"B045",4,"Limited early feed","Female",35,1868
+"B045",4,"Limited early feed","Female",42,2542
+"B046",4,"Limited early feed","Male",0,44
+"B046",4,"Limited early feed","Male",7,180
+"B046",4,"Limited early feed","Male",14,452
+"B046",4,"Limited early feed","Male",21,858
+"B046",4,"Limited early feed","Male",28,1397
+"B046",4,"Limited early feed","Male",35,2133
+"B046",4,"Limited early feed","Male",42,2947
+"B047",4,"Limited early feed","Female",0,42
+"B047",4,"Limited early feed","Female",7,184
+"B047",4,"Limited early feed","Female",14,418
+"B047",4,"Limited early feed","Female",21,751
+"B047",4,"Limited early feed","Female",28,1349
+"B047",4,"Limited early feed","Female",35,1984
+"B047",4,"Limited early feed","Female",42,2721
+"B048",4,"Limited early feed","Male",0,41
+"B048",4,"Limited early feed","Male",7,173
+"B048",4,"Limited early feed","Male",14,411
+"B048",4,"Limited early feed","Male",21,737
+"B048",4,"Limited early feed","Male",28,1293
+"B048",4,"Limited early feed","Male",35,2017
+"B048",4,"Limited early feed","Male",42,2600
+"B049",5,"Limited early feed","Female",0,42
+"B049",5,"Limited early feed","Female",7,177
+"B049",5,"Limited early feed","Female",14,416
+"B049",5,"Limited early feed","Female",21,759
+"B049",5,"Limited early feed","Female",28,1300
+"B049",5,"Limited early feed","Female",35,2021
+"B049",5,"Limited early feed","Female",42,2620
+"B050",5,"Limited early feed","Male",0,44
+"B050",5,"Limited early feed","Male",7,183
+"B050",5,"Limited early feed","Male",14,450
+"B050",5,"Limited early feed","Male",21,840
+"B050",5,"Limited early feed","Male",28,1460
+"B050",5,"Limited early feed","Male",35,2163
+"B050",5,"Limited early feed","Male",42,2963
+"B051",5,"Limited early feed","Female",0,41
+"B051",5,"Limited early feed","Female",7,172
+"B051",5,"Limited early feed","Female",14,387
+"B051",5,"Limited early feed","Female",21,700
+"B051",5,"Limited early feed","Female",28,1219
+"B051",5,"Limited early feed","Female",35,1773
+"B051",5,"Limited early feed","Female",42,2377
+"B052",5,"Limited early feed","Male",0,42
+"B052",5,"Limited early feed","Male",7,187
+"B052",5,"Limited early feed","Male",14,426
+"B052",5,"Limited early feed","Male",21,774
+"B052",5,"Limited early feed","Male",28,1370
+"B052",5,"Limited early feed","Male",35,2077
+"B052",5,"Limited early feed","Male",42,2762
+"B053",5,"Limited early feed","Female",0,41
+"B053",5,"Limited early feed","Female",7,171
+"B053",5,"Limited early feed","Female",14,392
+"B053",5,"Limited early feed","Female",21,717
+"B053",5,"Limited early feed","Female",28,1225
+"B053",5,"Limited early feed","Female",35,1857
+"B053",5,"Limited early feed","Female",42,2484
+"B054",5,"Limited early feed","Male",0,43
+"B054",5,"Limited early feed","Male",7,183
+"B054",5,"Limited early feed","Male",14,422
+"B054",5,"Limited early feed","Male",21,777
+"B054",5,"Limited early feed","Male",28,1381
+"B054",5,"Limited early feed","Male",35,2031
+"B054",5,"Limited early feed","Male",42,2768
+"B055",5,"Limited early feed","Female",0,41
+"B055",5,"Limited early feed","Female",7,180
+"B055",5,"Limited early feed","Female",14,384
+"B055",5,"Limited early feed","Female",21,737
+"B055",5,"Limited early feed","Female",28,1280
+"B055",5,"Limited early feed","Female",35,1898
+"B055",5,"Limited early feed","Female",42,2582
+"B056",5,"Limited early feed","Male",0,43
+"B056",5,"Limited early feed","Male",7,187
+"B056",5,"Limited early feed","Male",14,442
+"B056",5,"Limited early feed","Male",21,831
+"B056",5,"Limited early feed","Male",28,1441
+"B056",5,"Limited early feed","Male",35,2245
+"B056",5,"Limited early feed","Male",42,2981
+"B057",5,"Limited early feed","Female",0,41
+"B057",5,"Limited early feed","Female",7,167
+"B057",5,"Limited early feed","Female",14,371
+"B057",5,"Limited early feed","Female",21,699
+"B057",5,"Limited early feed","Female",28,1194
+"B057",5,"Limited early feed","Female",35,1773
+"B057",5,"Limited early feed","Female",42,2416
+"B058",5,"Limited early feed","Male",0,43
+"B058",5,"Limited early feed","Male",7,191
+"B058",5,"Limited early feed","Male",14,456
+"B058",5,"Limited early feed","Male",21,838
+"B058",5,"Limited early feed","Male",28,1474
+"B058",5,"Limited early feed","Male",35,2248
+"B058",5,"Limited early feed","Male",42,2967
+"B059",5,"Limited early feed","Female",0,41
+"B059",5,"Limited early feed","Female",7,179
+"B059",5,"Limited early feed","Female",14,407
+"B059",5,"Limited early feed","Female",21,780
+"B059",5,"Limited early feed","Female",28,1333
+"B059",5,"Limited early feed","Female",35,2016
+"B059",5,"Limited early feed","Female",42,2643
+"B060",5,"Limited early feed","Male",0,44
+"B060",5,"Limited early feed","Male",7,199
+"B060",5,"Limited early feed","Male",14,466
+"B060",5,"Limited early feed","Male",21,883
+"B060",5,"Limited early feed","Male",28,1515
+"B060",5,"Limited early feed","Male",35,2448
+"B060",5,"Limited early feed","Male",42,3235
+"B061",6,"Limited early feed","Female",0,40
+"B061",6,"Limited early feed","Female",7,168
+"B061",6,"Limited early feed","Female",14,385
+"B061",6,"Limited early feed","Female",21,696
+"B061",6,"Limited early feed","Female",28,1240
+"B061",6,"Limited early feed","Female",35,1839
+"B061",6,"Limited early feed","Female",42,2474
+"B062",6,"Limited early feed","Male",0,42
+"B062",6,"Limited early feed","Male",7,192
+"B062",6,"Limited early feed","Male",14,442
+"B062",6,"Limited early feed","Male",21,857
+"B062",6,"Limited early feed","Male",28,1483
+"B062",6,"Limited early feed","Male",35,2297
+"B062",6,"Limited early feed","Male",42,3051
+"B063",6,"Limited early feed","Female",0,42
+"B063",6,"Limited early feed","Female",7,178
+"B063",6,"Limited early feed","Female",14,413
+"B063",6,"Limited early feed","Female",21,745
+"B063",6,"Limited early feed","Female",28,1358
+"B063",6,"Limited early feed","Female",35,2017
+"B063",6,"Limited early feed","Female",42,2755
+"B064",6,"Limited early feed","Male",0,44
+"B064",6,"Limited early feed","Male",7,181
+"B064",6,"Limited early feed","Male",14,436
+"B064",6,"Limited early feed","Male",21,818
+"B064",6,"Limited early feed","Male",28,1411
+"B064",6,"Limited early feed","Male",35,2121
+"B064",6,"Limited early feed","Male",42,2919
+"B065",6,"Limited early feed","Female",0,42
+"B065",6,"Limited early feed","Female",7,177
+"B065",6,"Limited early feed","Female",14,415
+"B065",6,"Limited early feed","Female",21,769
+"B065",6,"Limited early feed","Female",28,1360
+"B065",6,"Limited early feed","Female",35,2057
+"B065",6,"Limited early feed","Female",42,2720
+"B066",6,"Limited early feed","Male",0,42
+"B066",6,"Limited early feed","Male",7,185
+"B066",6,"Limited early feed","Male",14,400
+"B066",6,"Limited early feed","Male",21,759
+"B066",6,"Limited early feed","Male",28,1348
+"B066",6,"Limited early feed","Male",35,1984
+"B066",6,"Limited early feed","Male",42,2743
+"B067",6,"Limited early feed","Female",0,39
+"B067",6,"Limited early feed","Female",7,162
+"B067",6,"Limited early feed","Female",14,359
+"B067",6,"Limited early feed","Female",21,666
+"B067",6,"Limited early feed","Female",28,1137
+"B067",6,"Limited early feed","Female",35,1712
+"B067",6,"Limited early feed","Female",42,2351
+"B068",6,"Limited early feed","Male",0,44
+"B068",6,"Limited early feed","Male",7,179
+"B068",6,"Limited early feed","Male",14,414
+"B068",6,"Limited early feed","Male",21,788
+"B068",6,"Limited early feed","Male",28,1336
+"B068",6,"Limited early feed","Male",35,1985
+"B068",6,"Limited early feed","Male",42,2705
+"B069",6,"Limited early feed","Female",0,42
+"B069",6,"Limited early feed","Female",7,180
+"B069",6,"Limited early feed","Female",14,401
+"B069",6,"Limited early feed","Female",21,780
+"B069",6,"Limited early feed","Female",28,1350
+"B069",6,"Limited early feed","Female",35,2013
+"B069",6,"Limited early feed","Female",42,2655
+"B070",6,"Limited early feed","Male",0,43
+"B070",6,"Limited early feed","Male",7,180
+"B070",6,"Limited early feed","Male",14,431
+"B070",6,"Limited early feed","Male",21,811
+"B070",6,"Limited early feed","Male",28,1427
+"B070",6,"Limited early feed","Male",35,2255
+"B070",6,"Limited early feed","Male",42,2930
+"B071",6,"Limited early feed","Female",0,41
+"B071",6,"Limited early feed","Female",7,171
+"B071",6,"Limited early feed","Female",14,398
+"B071",6,"Limited early feed","Female",21,732
+"B071",6,"Limited early feed","Female",28,1281
+"B071",6,"Limited early feed","Female",35,1916
+"B071",6,"Limited early feed","Female",42,2646
+"B072",6,"Limited early feed","Male",0,42
+"B072",6,"Limited early feed","Male",7,189
+"B072",6,"Limited early feed","Male",14,442
+"B072",6,"Limited early feed","Male",21,811
+"B072",6,"Limited early feed","Male",28,1452
+"B072",6,"Limited early feed","Male",35,2178
+"B072",6,"Limited early feed","Male",42,2931
+"B073",7,"Limited early feed","Female",0,42
+"B073",7,"Limited early feed","Female",7,174
+"B073",7,"Limited early feed","Female",14,402
+"B073",7,"Limited early feed","Female",21,727
+"B073",7,"Limited early feed","Female",28,1274
+"B073",7,"Limited early feed","Female",35,2028
+"B073",7,"Limited early feed","Female",42,2548
+"B074",7,"Limited early feed","Male",0,43
+"B074",7,"Limited early feed","Male",7,194
+"B074",7,"Limited early feed","Male",14,426
+"B074",7,"Limited early feed","Male",21,825
+"B074",7,"Limited early feed","Male",28,1362
+"B074",7,"Limited early feed","Male",35,2125
+"B074",7,"Limited early feed","Male",42,2782
+"B075",7,"Limited early feed","Female",0,40
+"B075",7,"Limited early feed","Female",7,175
+"B075",7,"Limited early feed","Female",14,399
+"B075",7,"Limited early feed","Female",21,745
+"B075",7,"Limited early feed","Female",28,1286
+"B075",7,"Limited early feed","Female",35,1978
+"B075",7,"Limited early feed","Female",42,2694
+"B076",7,"Limited early feed","Male",0,41
+"B076",7,"Limited early feed","Male",7,178
+"B076",7,"Limited early feed","Male",14,393
+"B076",7,"Limited early feed","Male",21,756
+"B076",7,"Limited early feed","Male",28,1322
+"B076",7,"Limited early feed","Male",35,1950
+"B076",7,"Limited early feed","Male",42,2699
+"B077",7,"Limited early feed","Female",0,44
+"B077",7,"Limited early feed","Female",7,182
+"B077",7,"Limited early feed","Female",14,417
+"B077",7,"Limited early feed","Female",21,819
+"B077",7,"Limited early feed","Female",28,1378
+"B077",7,"Limited early feed","Female",35,2074
+"B077",7,"Limited early feed","Female",42,2849
+"B078",7,"Limited early feed","Male",0,44
+"B078",7,"Limited early feed","Male",7,182
+"B078",7,"Limited early feed","Male",14,439
+"B078",7,"Limited early feed","Male",21,806
+"B078",7,"Limited early feed","Male",28,1404
+"B078",7,"Limited early feed","Male",35,2115
+"B078",7,"Limited early feed","Male",42,2762
+"B079",7,"Limited early feed","Female",0,43
+"B079",7,"Limited early feed","Female",7,180
+"B079",7,"Limited early feed","Female",14,435
+"B079",7,"Limited early feed","Female",21,802
+"B079",7,"Limited early feed","Female",28,1332
+"B079",7,"Limited early feed","Female",35,2058
+"B079",7,"Limited early feed","Female",42,2883
+"B080",7,"Limited early feed","Male",0,42
+"B080",7,"Limited early feed","Male",7,175
+"B080",7,"Limited early feed","Male",14,446
+"B080",7,"Limited early feed","Male",21,792
+"B080",7,"Limited early feed","Male",28,1357
+"B080",7,"Limited early feed","Male",35,2155
+"B080",7,"Limited early feed","Male",42,2881
+"B081",7,"Limited early feed","Female",0,43
+"B081",7,"Limited early feed","Female",7,182
+"B081",7,"Limited early feed","Female",14,434
+"B081",7,"Limited early feed","Female",21,826
+"B081",7,"Limited early feed","Female",28,1406
+"B081",7,"Limited early feed","Female",35,2128
+"B081",7,"Limited early feed","Female",42,2872
+"B082",7,"Limited early feed","Male",0,42
+"B082",7,"Limited early feed","Male",7,201
+"B082",7,"Limited early feed","Male",14,472
+"B082",7,"Limited early feed","Male",21,866
+"B082",7,"Limited early feed","Male",28,1534
+"B082",7,"Limited early feed","Male",35,2289
+"B082",7,"Limited early feed","Male",42,3175
+"B083",7,"Limited early feed","Female",0,40
+"B083",7,"Limited early feed","Female",7,173
+"B083",7,"Limited early feed","Female",14,387
+"B083",7,"Limited early feed","Female",21,667
+"B083",7,"Limited early feed","Female",28,1189
+"B083",7,"Limited early feed","Female",35,1779
+"B083",7,"Limited early feed","Female",42,2444
+"B084",7,"Limited early feed","Male",0,43
+"B084",7,"Limited early feed","Male",7,179
+"B084",7,"Limited early feed","Male",14,433
+"B084",7,"Limited early feed","Male",21,809
+"B084",7,"Limited early feed","Male",28,1415
+"B084",7,"Limited early feed","Male",35,2053
+"B084",7,"Limited early feed","Male",42,2798
+"B085",8,"Limited early feed","Female",0,40
+"B085",8,"Limited early feed","Female",7,167
+"B085",8,"Limited early feed","Female",14,365
+"B085",8,"Limited early feed","Female",21,668
+"B085",8,"Limited early feed","Female",28,1181
+"B085",8,"Limited early feed","Female",35,1717
+"B085",8,"Limited early feed","Female",42,2379
+"B086",8,"Limited early feed","Male",0,39
+"B086",8,"Limited early feed","Male",7,167
+"B086",8,"Limited early feed","Male",14,395
+"B086",8,"Limited early feed","Male",21,690
+"B086",8,"Limited early feed","Male",28,1194
+"B086",8,"Limited early feed","Male",35,1837
+"B086",8,"Limited early feed","Male",42,2442
+"B087",8,"Limited early feed","Female",0,42
+"B087",8,"Limited early feed","Female",7,176
+"B087",8,"Limited early feed","Female",14,412
+"B087",8,"Limited early feed","Female",21,757
+"B087",8,"Limited early feed","Female",28,1292
+"B087",8,"Limited early feed","Female",35,1969
+"B087",8,"Limited early feed","Female",42,2674
+"B088",8,"Limited early feed","Male",0,44
+"B088",8,"Limited early feed","Male",7,191
+"B088",8,"Limited early feed","Male",14,471
+"B088",8,"Limited early feed","Male",21,868
+"B088",8,"Limited early feed","Male",28,1551
+"B088",8,"Limited early feed","Male",35,2310
+"B088",8,"Limited early feed","Male",42,3126
+"B089",8,"Limited early feed","Female",0,40
+"B089",8,"Limited early feed","Female",7,171
+"B089",8,"Limited early feed","Female",14,385
+"B089",8,"Limited early feed","Female",21,686
+"B089",8,"Limited early feed","Female",28,1214
+"B089",8,"Limited early feed","Female",35,1846
+"B089",8,"Limited early feed","Female",42,2505
+"B090",8,"Limited early feed","Male",0,43
+"B090",8,"Limited early feed","Male",7,189
+"B090",8,"Limited early feed","Male",14,441
+"B090",8,"Limited early feed","Male",21,790
+"B090",8,"Limited early feed","Male",28,1398
+"B090",8,"Limited early feed","Male",35,2103
+"B090",8,"Limited early feed","Male",42,2888
+"B091",8,"Limited early feed","Female",0,41
+"B091",8,"Limited early feed","Female",7,168
+"B091",8,"Limited early feed","Female",14,366
+"B091",8,"Limited early feed","Female",21,682
+"B091",8,"Limited early feed","Female",28,1170
+"B091",8,"Limited early feed","Female",35,1788
+"B091",8,"Limited early feed","Female",42,2404
+"B092",8,"Limited early feed","Male",0,42
+"B092",8,"Limited early feed","Male",7,190
+"B092",8,"Limited early feed","Male",14,439
+"B092",8,"Limited early feed","Male",21,803
+"B092",8,"Limited early feed","Male",28,1371
+"B092",8,"Limited early feed","Male",35,2073
+"B092",8,"Limited early feed","Male",42,2918
+"B093",8,"Limited early feed","Female",0,40
+"B093",8,"Limited early feed","Female",7,163
+"B093",8,"Limited early feed","Female",14,373
+"B093",8,"Limited early feed","Female",21,672
+"B093",8,"Limited early feed","Female",28,1195
+"B093",8,"Limited early feed","Female",35,1773
+"B093",8,"Limited early feed","Female",42,2446
+"B094",8,"Limited early feed","Male",0,45
+"B094",8,"Limited early feed","Male",7,200
+"B094",8,"Limited early feed","Male",14,478
+"B094",8,"Limited early feed","Male",21,897
+"B094",8,"Limited early feed","Male",28,1624
+"B094",8,"Limited early feed","Male",35,2399
+"B094",8,"Limited early feed","Male",42,3258
+"B095",8,"Limited early feed","Female",0,40
+"B095",8,"Limited early feed","Female",7,170
+"B095",8,"Limited early feed","Female",14,373
+"B095",8,"Limited early feed","Female",21,682
+"B095",8,"Limited early feed","Female",28,1183
+"B095",8,"Limited early feed","Female",35,1814
+"B095",8,"Limited early feed","Female",42,2406
+"B096",8,"Limited early feed","Male",0,43
+"B096",8,"Limited early feed","Male",7,185
+"B096",8,"Limited early feed","Male",14,427
+"B096",8,"Limited early feed","Male",21,798
+"B096",8,"Limited early feed","Male",28,1442
+"B096",8,"Limited early feed","Male",35,2100
+"B096",8,"Limited early feed","Male",42,2925
+"B097",9,"Limited early feed","Female",0,41
+"B097",9,"Limited early feed","Female",7,183
+"B097",9,"Limited early feed","Female",14,419
+"B097",9,"Limited early feed","Female",21,756
+"B097",9,"Limited early feed","Female",28,1321
+"B097",9,"Limited early feed","Female",35,1984
+"B097",9,"Limited early feed","Female",42,2621
+"B098",9,"Limited early feed","Male",0,44
+"B098",9,"Limited early feed","Male",7,189
+"B098",9,"Limited early feed","Male",14,453
+"B098",9,"Limited early feed","Male",21,833
+"B098",9,"Limited early feed","Male",28,1506
+"B098",9,"Limited early feed","Male",35,2164
+"B098",9,"Limited early feed","Male",42,2928
+"B099",9,"Limited early feed","Female",0,41
+"B099",9,"Limited early feed","Female",7,180
+"B099",9,"Limited early feed","Female",14,402
+"B099",9,"Limited early feed","Female",21,759
+"B099",9,"Limited early feed","Female",28,1280
+"B099",9,"Limited early feed","Female",35,1991
+"B099",9,"Limited early feed","Female",42,2696
+"B100",9,"Limited early feed","Male",0,41
+"B100",9,"Limited early feed","Male",7,176
+"B100",9,"Limited early feed","Male",14,416
+"B100",9,"Limited early feed","Male",21,763
+"B100",9,"Limited early feed","Male",28,1339
+"B100",9,"Limited early feed","Male",35,2025
+"B100",9,"Limited early feed","Male",42,2697
+"B101",9,"Limited early feed","Female",0,42
+"B101",9,"Limited early feed","Female",7,182
+"B101",9,"Limited early feed","Female",14,418
+"B101",9,"Limited early feed","Female",21,804
+"B101",9,"Limited early feed","Female",28,1415
+"B101",9,"Limited early feed","Female",35,2166
+"B101",9,"Limited early feed","Female",42,2816
+"B102",9,"Limited early feed","Male",0,42
+"B102",9,"Limited early feed","Male",7,175
+"B102",9,"Limited early feed","Male",14,410
+"B102",9,"Limited early feed","Male",21,773
+"B102",9,"Limited early feed","Male",28,1302
+"B102",9,"Limited early feed","Male",35,2046
+"B102",9,"Limited early feed","Male",42,2703
+"B103",9,"Limited early feed","Female",0,40
+"B103",9,"Limited early feed","Female",7,165
+"B103",9,"Limited early feed","Female",14,379
+"B103",9,"Limited early feed","Female",21,691
+"B103",9,"Limited early feed","Female",28,1206
+"B103",9,"Limited early feed","Female",35,1777
+"B103",9,"Limited early feed","Female",42,2407
+"B104",9,"Limited early feed","Male",0,44
+"B104",9,"Limited early feed","Male",7,199
+"B104",9,"Limited early feed","Male",14,472
+"B104",9,"Limited early feed","Male",21,928
+"B104",9,"Limited early feed","Male",28,1574
+"B104",9,"Limited early feed","Male",35,2327
+"B104",9,"Limited early feed","Male",42,3123
+"B105",9,"Limited early feed","Female",0,43
+"B105",9,"Limited early feed","Female",7,178
+"B105",9,"Limited early feed","Female",14,421
+"B105",9,"Limited early feed","Female",21,771
+"B105",9,"Limited early feed","Female",28,1352
+"B105",9,"Limited early feed","Female",35,1998
+"B105",9,"Limited early feed","Female",42,2649
+"B106",9,"Limited early feed","Male",0,42
+"B106",9,"Limited early feed","Male",7,183
+"B106",9,"Limited early feed","Male",14,417
+"B106",9,"Limited early feed","Male",21,792
+"B106",9,"Limited early feed","Male",28,1339
+"B106",9,"Limited early feed","Male",35,1985
+"B106",9,"Limited early feed","Male",42,2748
+"B107",9,"Limited early feed","Female",0,40
+"B107",9,"Limited early feed","Female",7,174
+"B107",9,"Limited early feed","Female",14,383
+"B107",9,"Limited early feed","Female",21,695
+"B107",9,"Limited early feed","Female",28,1193
+"B107",9,"Limited early feed","Female",35,1816
+"B107",9,"Limited early feed","Female",42,2448
+"B108",9,"Limited early feed","Male",0,41
+"B108",9,"Limited early feed","Male",7,188
+"B108",9,"Limited early feed","Male",14,439
+"B108",9,"Limited early feed","Male",21,798
+"B108",9,"Limited early feed","Male",28,1410
+"B108",9,"Limited early feed","Male",35,2161
+"B108",9,"Limited early feed","Male",42,2924
+"B109",10,"Full feed","Female",0,41
+"B109",10,"Full feed","Female",7,172
+"B109",10,"Full feed","Female",14,448
+"B109",10,"Full feed","Female",21,853
+"B109",10,"Full feed","Female",28,1431
+"B109",10,"Full feed","Female",35,2095
+"B109",10,"Full feed","Female",42,2647
+"B110",10,"Full feed","Male",0,42
+"B110",10,"Full feed","Male",7,177
+"B110",10,"Full feed","Male",14,465
+"B110",10,"Full feed","Male",21,909
+"B110",10,"Full feed","Male",28,1540
+"B110",10,"Full feed","Male",35,2155
+"B110",10,"Full feed","Male",42,2767
+"B111",10,"Full feed","Female",0,44
+"B111",10,"Full feed","Female",7,186
+"B111",10,"Full feed","Female",14,501
+"B111",10,"Full feed","Female",21,984
+"B111",10,"Full feed","Female",28,1682
+"B111",10,"Full feed","Female",35,2395
+"B111",10,"Full feed","Female",42,3183
+"B112",10,"Full feed","Male",0,41
+"B112",10,"Full feed","Male",7,180
+"B112",10,"Full feed","Male",14,479
+"B112",10,"Full feed","Male",21,956
+"B112",10,"Full feed","Male",28,1546
+"B112",10,"Full feed","Male",35,2293
+"B112",10,"Full feed","Male",42,2933
+"B113",10,"Full feed","Female",0,40
+"B113",10,"Full feed","Female",7,167
+"B113",10,"Full feed","Female",14,413
+"B113",10,"Full feed","Female",21,763
+"B113",10,"Full feed","Female",28,1273
+"B113",10,"Full feed","Female",35,1822
+"B113",10,"Full feed","Female",42,2457
+"B114",10,"Full feed","Male",0,42
+"B114",10,"Full feed","Male",7,172
+"B114",10,"Full feed","Male",14,457
+"B114",10,"Full feed","Male",21,877
+"B114",10,"Full feed","Male",28,1492
+"B114",10,"Full feed","Male",35,2141
+"B114",10,"Full feed","Male",42,2822
+"B115",10,"Full feed","Female",0,41
+"B115",10,"Full feed","Female",7,178
+"B115",10,"Full feed","Female",14,465
+"B115",10,"Full feed","Female",21,940
+"B115",10,"Full feed","Female",28,1554
+"B115",10,"Full feed","Female",35,2157
+"B115",10,"Full feed","Female",42,2872
+"B116",10,"Full feed","Male",0,42
+"B116",10,"Full feed","Male",7,187
+"B116",10,"Full feed","Male",14,485
+"B116",10,"Full feed","Male",21,1032
+"B116",10,"Full feed","Male",28,1698
+"B116",10,"Full feed","Male",35,2389
+"B116",10,"Full feed","Male",42,3058
+"B117",10,"Full feed","Female",0,40
+"B117",10,"Full feed","Female",7,162
+"B117",10,"Full feed","Female",14,412
+"B117",10,"Full feed","Female",21,818
+"B117",10,"Full feed","Female",28,1277
+"B117",10,"Full feed","Female",35,1897
+"B117",10,"Full feed","Female",42,2498
+"B118",10,"Full feed","Male",0,44
+"B118",10,"Full feed","Male",7,192
+"B118",10,"Full feed","Male",14,519
+"B118",10,"Full feed","Male",21,1015
+"B118",10,"Full feed","Male",28,1727
+"B118",10,"Full feed","Male",35,2429
+"B118",10,"Full feed","Male",42,3265
+"B119",10,"Full feed","Female",0,38
+"B119",10,"Full feed","Female",7,160
+"B119",10,"Full feed","Female",14,413
+"B119",10,"Full feed","Female",21,796
+"B119",10,"Full feed","Female",28,1282
+"B119",10,"Full feed","Female",35,1881
+"B119",10,"Full feed","Female",42,2341
+"B120",10,"Full feed","Male",0,43
+"B120",10,"Full feed","Male",7,185
+"B120",10,"Full feed","Male",14,503
+"B120",10,"Full feed","Male",21,991
+"B120",10,"Full feed","Male",28,1611
+"B120",10,"Full feed","Male",35,2381
+"B120",10,"Full feed","Male",42,3101
+"B121",11,"Limited early feed","Female",0,40
+"B121",11,"Limited early feed","Female",7,169
+"B121",11,"Limited early feed","Female",14,392
+"B121",11,"Limited early feed","Female",21,721
+"B121",11,"Limited early feed","Female",28,1278
+"B121",11,"Limited early feed","Female",35,1917
+"B121",11,"Limited early feed","Female",42,2637
+"B122",11,"Limited early feed","Male",0,45
+"B122",11,"Limited early feed","Male",7,207
+"B122",11,"Limited early feed","Male",14,470
+"B122",11,"Limited early feed","Male",21,915
+"B122",11,"Limited early feed","Male",28,1593
+"B122",11,"Limited early feed","Male",35,2378
+"B122",11,"Limited early feed","Male",42,3319
+"B123",11,"Limited early feed","Female",0,39
+"B123",11,"Limited early feed","Female",7,172
+"B123",11,"Limited early feed","Female",14,383
+"B123",11,"Limited early feed","Female",21,702
+"B123",11,"Limited early feed","Female",28,1215
+"B123",11,"Limited early feed","Female",35,1885
+"B123",11,"Limited early feed","Female",42,2483
+"B124",11,"Limited early feed","Male",0,43
+"B124",11,"Limited early feed","Male",7,181
+"B124",11,"Limited early feed","Male",14,443
+"B124",11,"Limited early feed","Male",21,815
+"B124",11,"Limited early feed","Male",28,1374
+"B124",11,"Limited early feed","Male",35,2166
+"B124",11,"Limited early feed","Male",42,2915
+"B125",11,"Limited early feed","Female",0,44
+"B125",11,"Limited early feed","Female",7,193
+"B125",11,"Limited early feed","Female",14,453
+"B125",11,"Limited early feed","Female",21,879
+"B125",11,"Limited early feed","Female",28,1520
+"B125",11,"Limited early feed","Female",35,2244
+"B125",11,"Limited early feed","Female",42,2999
+"B126",11,"Limited early feed","Male",0,42
+"B126",11,"Limited early feed","Male",7,184
+"B126",11,"Limited early feed","Male",14,411
+"B126",11,"Limited early feed","Male",21,775
+"B126",11,"Limited early feed","Male",28,1376
+"B126",11,"Limited early feed","Male",35,2042
+"B126",11,"Limited early feed","Male",42,2775
+"B127",11,"Limited early feed","Female",0,44
+"B127",11,"Limited early feed","Female",7,194
+"B127",11,"Limited early feed","Female",14,446
+"B127",11,"Limited early feed","Female",21,845
+"B127",11,"Limited early feed","Female",28,1401
+"B127",11,"Limited early feed","Female",35,2147
+"B127",11,"Limited early feed","Female",42,3022
+"B128",11,"Limited early feed","Male",0,45
+"B128",11,"Limited early feed","Male",7,197
+"B128",11,"Limited early feed","Male",14,467
+"B128",11,"Limited early feed","Male",21,879
+"B128",11,"Limited early feed","Male",28,1557
+"B128",11,"Limited early feed","Male",35,2260
+"B128",11,"Limited early feed","Male",42,3056
+"B129",11,"Limited early feed","Female",0,44
+"B129",11,"Limited early feed","Female",7,191
+"B129",11,"Limited early feed","Female",14,454
+"B129",11,"Limited early feed","Female",21,892
+"B129",11,"Limited early feed","Female",28,1483
+"B129",11,"Limited early feed","Female",35,2301
+"B129",11,"Limited early feed","Female",42,3173
+"B130",11,"Limited early feed","Male",0,42
+"B130",11,"Limited early feed","Male",7,192
+"B130",11,"Limited early feed","Male",14,433
+"B130",11,"Limited early feed","Male",21,853
+"B130",11,"Limited early feed","Male",28,1468
+"B130",11,"Limited early feed","Male",35,2206
+"B130",11,"Limited early feed","Male",42,2942
+"B131",11,"Limited early feed","Female",0,39
+"B131",11,"Limited early feed","Female",7,169
+"B131",11,"Limited early feed","Female",14,385
+"B131",11,"Limited early feed","Female",21,732
+"B131",11,"Limited early feed","Female",28,1240
+"B131",11,"Limited early feed","Female",35,1879
+"B131",11,"Limited early feed","Female",42,2503
+"B132",11,"Limited early feed","Male",0,45
+"B132",11,"Limited early feed","Male",7,195
+"B132",11,"Limited early feed","Male",14,492
+"B132",11,"Limited early feed","Male",21,946
+"B132",11,"Limited early feed","Male",28,1666
+"B132",11,"Limited early feed","Male",35,2452
+"B132",11,"Limited early feed","Male",42,3360
+"B133",12,"Full feed","Female",0,42
+"B133",12,"Full feed","Female",7,185
+"B133",12,"Full feed","Female",14,493
+"B133",12,"Full feed","Female",21,995
+"B133",12,"Full feed","Female",28,1631
+"B133",12,"Full feed","Female",35,2264
+"B133",12,"Full feed","Female",42,3033
+"B134",12,"Full feed","Male",0,46
+"B134",12,"Full feed","Male",7,193
+"B134",12,"Full feed","Male",14,542
+"B134",12,"Full feed","Male",21,1090
+"B134",12,"Full feed","Male",28,1782
+"B134",12,"Full feed","Male",35,2608
+"B134",12,"Full feed","Male",42,3413
+"B135",12,"Full feed","Female",0,38
+"B135",12,"Full feed","Female",7,158
+"B135",12,"Full feed","Female",14,407
+"B135",12,"Full feed","Female",21,744
+"B135",12,"Full feed","Female",28,1282
+"B135",12,"Full feed","Female",35,1771
+"B135",12,"Full feed","Female",42,2428
+"B136",12,"Full feed","Male",0,43
+"B136",12,"Full feed","Male",7,186
+"B136",12,"Full feed","Male",14,523
+"B136",12,"Full feed","Male",21,1025
+"B136",12,"Full feed","Male",28,1732
+"B136",12,"Full feed","Male",35,2406
+"B136",12,"Full feed","Male",42,3126
+"B137",12,"Full feed","Female",0,41
+"B137",12,"Full feed","Female",7,171
+"B137",12,"Full feed","Female",14,468
+"B137",12,"Full feed","Female",21,908
+"B137",12,"Full feed","Female",28,1451
+"B137",12,"Full feed","Female",35,2178
+"B137",12,"Full feed","Female",42,2815
+"B138",12,"Full feed","Male",0,43
+"B138",12,"Full feed","Male",7,186
+"B138",12,"Full feed","Male",14,501
+"B138",12,"Full feed","Male",21,995
+"B138",12,"Full feed","Male",28,1681
+"B138",12,"Full feed","Male",35,2422
+"B138",12,"Full feed","Male",42,3171
+"B139",12,"Full feed","Female",0,40
+"B139",12,"Full feed","Female",7,169
+"B139",12,"Full feed","Female",14,459
+"B139",12,"Full feed","Female",21,898
+"B139",12,"Full feed","Female",28,1436
+"B139",12,"Full feed","Female",35,2055
+"B139",12,"Full feed","Female",42,2734
+"B140",12,"Full feed","Male",0,41
+"B140",12,"Full feed","Male",7,182
+"B140",12,"Full feed","Male",14,496
+"B140",12,"Full feed","Male",21,919
+"B140",12,"Full feed","Male",28,1549
+"B140",12,"Full feed","Male",35,2288
+"B140",12,"Full feed","Male",42,3022
+"B141",12,"Full feed","Female",0,41
+"B141",12,"Full feed","Female",7,174
+"B141",12,"Full feed","Female",14,459
+"B141",12,"Full feed","Female",21,913
+"B141",12,"Full feed","Female",28,1489
+"B141",12,"Full feed","Female",35,2102
+"B141",12,"Full feed","Female",42,2733
+"B142",12,"Full feed","Male",0,42
+"B142",12,"Full feed","Male",7,175
+"B142",12,"Full feed","Male",14,456
+"B142",12,"Full feed","Male",21,921
+"B142",12,"Full feed","Male",28,1533
+"B142",12,"Full feed","Male",35,2207
+"B142",12,"Full feed","Male",42,2860
+"B143",12,"Full feed","Female",0,40
+"B143",12,"Full feed","Female",7,174
+"B143",12,"Full feed","Female",14,460
+"B143",12,"Full feed","Female",21,928
+"B143",12,"Full feed","Female",28,1407
+"B143",12,"Full feed","Female",35,2080
+"B143",12,"Full feed","Female",42,2775
+"B144",12,"Full feed","Male",0,44
+"B144",12,"Full feed","Male",7,207
+"B144",12,"Full feed","Male",14,566
+"B144",12,"Full feed","Male",21,1144
+"B144",12,"Full feed","Male",28,1841
+"B144",12,"Full feed","Male",35,2697
+"B144",12,"Full feed","Male",42,3506
+"B145",13,"Full feed","Female",0,42
+"B145",13,"Full feed","Female",7,173
+"B145",13,"Full feed","Female",14,461
+"B145",13,"Full feed","Female",21,913
+"B145",13,"Full feed","Female",28,1504
+"B145",13,"Full feed","Female",35,2135
+"B145",13,"Full feed","Female",42,2770
+"B146",13,"Full feed","Male",0,43
+"B146",13,"Full feed","Male",7,181
+"B146",13,"Full feed","Male",14,474
+"B146",13,"Full feed","Male",21,933
+"B146",13,"Full feed","Male",28,1597
+"B146",13,"Full feed","Male",35,2279
+"B146",13,"Full feed","Male",42,2969
+"B147",13,"Full feed","Female",0,42
+"B147",13,"Full feed","Female",7,177
+"B147",13,"Full feed","Female",14,462
+"B147",13,"Full feed","Female",21,863
+"B147",13,"Full feed","Female",28,1453
+"B147",13,"Full feed","Female",35,2045
+"B147",13,"Full feed","Female",42,2807
+"B148",13,"Full feed","Male",0,45
+"B148",13,"Full feed","Male",7,192
+"B148",13,"Full feed","Male",14,551
+"B148",13,"Full feed","Male",21,1126
+"B148",13,"Full feed","Male",28,1894
+"B148",13,"Full feed","Male",35,2669
+"B148",13,"Full feed","Male",42,3629
+"B149",13,"Full feed","Female",0,41
+"B149",13,"Full feed","Female",7,170
+"B149",13,"Full feed","Female",14,441
+"B149",13,"Full feed","Female",21,884
+"B149",13,"Full feed","Female",28,1443
+"B149",13,"Full feed","Female",35,2095
+"B149",13,"Full feed","Female",42,2766
+"B150",13,"Full feed","Male",0,43
+"B150",13,"Full feed","Male",7,186
+"B150",13,"Full feed","Male",14,534
+"B150",13,"Full feed","Male",21,1079
+"B150",13,"Full feed","Male",28,1793
+"B150",13,"Full feed","Male",35,2511
+"B150",13,"Full feed","Male",42,3207
+"B151",13,"Full feed","Female",0,43
+"B151",13,"Full feed","Female",7,184
+"B151",13,"Full feed","Female",14,518
+"B151",13,"Full feed","Female",21,992
+"B151",13,"Full feed","Female",28,1640
+"B151",13,"Full feed","Female",35,2489
+"B151",13,"Full feed","Female",42,3337
+"B152",13,"Full feed","Male",0,44
+"B152",13,"Full feed","Male",7,196
+"B152",13,"Full feed","Male",14,504
+"B152",13,"Full feed","Male",21,1051
+"B152",13,"Full feed","Male",28,1688
+"B152",13,"Full feed","Male",35,2379
+"B152",13,"Full feed","Male",42,3169
+"B153",13,"Full feed","Female",0,42
+"B153",13,"Full feed","Female",7,180
+"B153",13,"Full feed","Female",14,495
+"B153",13,"Full feed","Female",21,985
+"B153",13,"Full feed","Female",28,1659
+"B153",13,"Full feed","Female",35,2376
+"B153",13,"Full feed","Female",42,3060
+"B154",13,"Full feed","Male",0,43
+"B154",13,"Full feed","Male",7,180
+"B154",13,"Full feed","Male",14,512
+"B154",13,"Full feed","Male",21,959
+"B154",13,"Full feed","Male",28,1610
+"B154",13,"Full feed","Male",35,2263
+"B154",13,"Full feed","Male",42,3005
+"B155",13,"Full feed","Female",0,42
+"B155",13,"Full feed","Female",7,172
+"B155",13,"Full feed","Female",14,444
+"B155",13,"Full feed","Female",21,880
+"B155",13,"Full feed","Female",28,1410
+"B155",13,"Full feed","Female",35,2079
+"B155",13,"Full feed","Female",42,2671
+"B156",13,"Full feed","Male",0,41
+"B156",13,"Full feed","Male",7,184
+"B156",13,"Full feed","Male",14,475
+"B156",13,"Full feed","Male",21,936
+"B156",13,"Full feed","Male",28,1508
+"B156",13,"Full feed","Male",35,2288
+"B156",13,"Full feed","Male",42,2842
+"B157",14,"Limited early feed","Female",0,43
+"B157",14,"Limited early feed","Female",7,190
+"B157",14,"Limited early feed","Female",14,448
+"B157",14,"Limited early feed","Female",21,833
+"B157",14,"Limited early feed","Female",28,1451
+"B157",14,"Limited early feed","Female",35,2166
+"B157",14,"Limited early feed","Female",42,2883
+"B158",14,"Limited early feed","Male",0,41
+"B158",14,"Limited early feed","Male",7,179
+"B158",14,"Limited early feed","Male",14,416
+"B158",14,"Limited early feed","Male",21,748
+"B158",14,"Limited early feed","Male",28,1345
+"B158",14,"Limited early feed","Male",35,1991
+"B158",14,"Limited early feed","Male",42,2720
+"B159",14,"Limited early feed","Female",0,42
+"B159",14,"Limited early feed","Female",7,179
+"B159",14,"Limited early feed","Female",14,403
+"B159",14,"Limited early feed","Female",21,772
+"B159",14,"Limited early feed","Female",28,1315
+"B159",14,"Limited early feed","Female",35,2005
+"B159",14,"Limited early feed","Female",42,2776
+"B160",14,"Limited early feed","Male",0,44
+"B160",14,"Limited early feed","Male",7,190
+"B160",14,"Limited early feed","Male",14,433
+"B160",14,"Limited early feed","Male",21,825
+"B160",14,"Limited early feed","Male",28,1437
+"B160",14,"Limited early feed","Male",35,2178
+"B160",14,"Limited early feed","Male",42,2910
+"B161",14,"Limited early feed","Female",0,40
+"B161",14,"Limited early feed","Female",7,171
+"B161",14,"Limited early feed","Female",14,380
+"B161",14,"Limited early feed","Female",21,683
+"B161",14,"Limited early feed","Female",28,1221
+"B161",14,"Limited early feed","Female",35,1835
+"B161",14,"Limited early feed","Female",42,2456
+"B162",14,"Limited early feed","Male",0,43
+"B162",14,"Limited early feed","Male",7,193
+"B162",14,"Limited early feed","Male",14,468
+"B162",14,"Limited early feed","Male",21,890
+"B162",14,"Limited early feed","Male",28,1504
+"B162",14,"Limited early feed","Male",35,2265
+"B162",14,"Limited early feed","Male",42,3028
+"B163",14,"Limited early feed","Female",0,43
+"B163",14,"Limited early feed","Female",7,190
+"B163",14,"Limited early feed","Female",14,425
+"B163",14,"Limited early feed","Female",21,836
+"B163",14,"Limited early feed","Female",28,1447
+"B163",14,"Limited early feed","Female",35,2160
+"B163",14,"Limited early feed","Female",42,2891
+"B164",14,"Limited early feed","Male",0,42
+"B164",14,"Limited early feed","Male",7,176
+"B164",14,"Limited early feed","Male",14,405
+"B164",14,"Limited early feed","Male",21,753
+"B164",14,"Limited early feed","Male",28,1309
+"B164",14,"Limited early feed","Male",35,1998
+"B164",14,"Limited early feed","Male",42,2725
+"B165",14,"Limited early feed","Female",0,41
+"B165",14,"Limited early feed","Female",7,169
+"B165",14,"Limited early feed","Female",14,403
+"B165",14,"Limited early feed","Female",21,753
+"B165",14,"Limited early feed","Female",28,1211
+"B165",14,"Limited early feed","Female",35,1969
+"B165",14,"Limited early feed","Female",42,2604
+"B166",14,"Limited early feed","Male",0,43
+"B166",14,"Limited early feed","Male",7,180
+"B166",14,"Limited early feed","Male",14,429
+"B166",14,"Limited early feed","Male",21,798
+"B166",14,"Limited early feed","Male",28,1369
+"B166",14,"Limited early feed","Male",35,2114
+"B166",14,"Limited early feed","Male",42,2825
+"B167",14,"Limited early feed","Female",0,41
+"B167",14,"Limited early feed","Female",7,178
+"B167",14,"Limited early feed","Female",14,399
+"B167",14,"Limited early feed","Female",21,721
+"B167",14,"Limited early feed","Female",28,1226
+"B167",14,"Limited early feed","Female",35,1929
+"B167",14,"Limited early feed","Female",42,2508
+"B168",14,"Limited early feed","Male",0,44
+"B168",14,"Limited early feed","Male",7,195
+"B168",14,"Limited early feed","Male",14,453
+"B168",14,"Limited early feed","Male",21,899
+"B168",14,"Limited early feed","Male",28,1540
+"B168",14,"Limited early feed","Male",35,2321
+"B168",14,"Limited early feed","Male",42,3164
+"B169",15,"Limited early feed","Female",0,40
+"B169",15,"Limited early feed","Female",7,163
+"B169",15,"Limited early feed","Female",14,368
+"B169",15,"Limited early feed","Female",21,645
+"B169",15,"Limited early feed","Female",28,1145
+"B169",15,"Limited early feed","Female",35,1771
+"B169",15,"Limited early feed","Female",42,2273
+"B170",15,"Limited early feed","Male",0,43
+"B170",15,"Limited early feed","Male",7,190
+"B170",15,"Limited early feed","Male",14,438
+"B170",15,"Limited early feed","Male",21,842
+"B170",15,"Limited early feed","Male",28,1460
+"B170",15,"Limited early feed","Male",35,2135
+"B170",15,"Limited early feed","Male",42,2931
+"B171",15,"Limited early feed","Female",0,40
+"B171",15,"Limited early feed","Female",7,170
+"B171",15,"Limited early feed","Female",14,395
+"B171",15,"Limited early feed","Female",21,707
+"B171",15,"Limited early feed","Female",28,1241
+"B171",15,"Limited early feed","Female",35,1894
+"B171",15,"Limited early feed","Female",42,2461
+"B172",15,"Limited early feed","Male",0,41
+"B172",15,"Limited early feed","Male",7,180
+"B172",15,"Limited early feed","Male",14,407
+"B172",15,"Limited early feed","Male",21,746
+"B172",15,"Limited early feed","Male",28,1310
+"B172",15,"Limited early feed","Male",35,1918
+"B172",15,"Limited early feed","Male",42,2621
+"B173",15,"Limited early feed","Female",0,40
+"B173",15,"Limited early feed","Female",7,163
+"B173",15,"Limited early feed","Female",14,379
+"B173",15,"Limited early feed","Female",21,691
+"B173",15,"Limited early feed","Female",28,1169
+"B173",15,"Limited early feed","Female",35,1841
+"B173",15,"Limited early feed","Female",42,2405
+"B174",15,"Limited early feed","Male",0,43
+"B174",15,"Limited early feed","Male",7,180
+"B174",15,"Limited early feed","Male",14,428
+"B174",15,"Limited early feed","Male",21,818
+"B174",15,"Limited early feed","Male",28,1413
+"B174",15,"Limited early feed","Male",35,2084
+"B174",15,"Limited early feed","Male",42,2886
+"B175",15,"Limited early feed","Female",0,43
+"B175",15,"Limited early feed","Female",7,173
+"B175",15,"Limited early feed","Female",14,405
+"B175",15,"Limited early feed","Female",21,736
+"B175",15,"Limited early feed","Female",28,1260
+"B175",15,"Limited early feed","Female",35,1963
+"B175",15,"Limited early feed","Female",42,2469
+"B176",15,"Limited early feed","Male",0,44
+"B176",15,"Limited early feed","Male",7,195
+"B176",15,"Limited early feed","Male",14,455
+"B176",15,"Limited early feed","Male",21,860
+"B176",15,"Limited early feed","Male",28,1520
+"B176",15,"Limited early feed","Male",35,2242
+"B176",15,"Limited early feed","Male",42,3037
+"B177",15,"Limited early feed","Female",0,40
+"B177",15,"Limited early feed","Female",7,163
+"B177",15,"Limited early feed","Female",14,377
+"B177",15,"Limited early feed","Female",21,683
+"B177",15,"Limited early feed","Female",28,1156
+"B177",15,"Limited early feed","Female",35,1730
+"B177",15,"Limited early feed","Female",42,2370
+"B178",15,"Limited early feed","Male",0,44
+"B178",15,"Limited early feed","Male",7,190
+"B178",15,"Limited early feed","Male",14,445
+"B178",15,"Limited early feed","Male",21,869
+"B178",15,"Limited early feed","Male",28,1470
+"B178",15,"Limited early feed","Male",35,2275
+"B178",15,"Limited early feed","Male",42,3064
+"B179",15,"Limited early feed","Female",0,40
+"B179",15,"Limited early feed","Female",7,162
+"B179",15,"Limited early feed","Female",14,349
+"B179",15,"Limited early feed","Female",21,656
+"B179",15,"Limited early feed","Female",28,1126
+"B179",15,"Limited early feed","Female",35,1759
+"B179",15,"Limited early feed","Female",42,2321
+"B180",15,"Limited early feed","Male",0,42
+"B180",15,"Limited early feed","Male",7,187
+"B180",15,"Limited early feed","Male",14,426
+"B180",15,"Limited early feed","Male",21,785
+"B180",15,"Limited early feed","Male",28,1439
+"B180",15,"Limited early feed","Male",35,2074
+"B180",15,"Limited early feed","Male",42,2974
+"B181",16,"Full feed","Female",0,42
+"B181",16,"Full feed","Female",7,178
+"B181",16,"Full feed","Female",14,474
+"B181",16,"Full feed","Female",21,926
+"B181",16,"Full feed","Female",28,1578
+"B181",16,"Full feed","Female",35,2191
+"B181",16,"Full feed","Female",42,2959
+"B182",16,"Full feed","Male",0,41
+"B182",16,"Full feed","Male",7,180
+"B182",16,"Full feed","Male",14,480
+"B182",16,"Full feed","Male",21,937
+"B182",16,"Full feed","Male",28,1477
+"B182",16,"Full feed","Male",35,2152
+"B182",16,"Full feed","Male",42,2990
+"B183",16,"Full feed","Female",0,42
+"B183",16,"Full feed","Female",7,172
+"B183",16,"Full feed","Female",14,458
+"B183",16,"Full feed","Female",21,858
+"B183",16,"Full feed","Female",28,1457
+"B183",16,"Full feed","Female",35,2047
+"B183",16,"Full feed","Female",42,2663
+"B184",16,"Full feed","Male",0,43
+"B184",16,"Full feed","Male",7,191
+"B184",16,"Full feed","Male",14,506
+"B184",16,"Full feed","Male",21,1017
+"B184",16,"Full feed","Male",28,1720
+"B184",16,"Full feed","Male",35,2510
+"B184",16,"Full feed","Male",42,3175
+"B185",16,"Full feed","Female",0,40
+"B185",16,"Full feed","Female",7,175
+"B185",16,"Full feed","Female",14,468
+"B185",16,"Full feed","Female",21,887
+"B185",16,"Full feed","Female",28,1471
+"B185",16,"Full feed","Female",35,2196
+"B185",16,"Full feed","Female",42,2900
+"B186",16,"Full feed","Male",0,41
+"B186",16,"Full feed","Male",7,177
+"B186",16,"Full feed","Male",14,476
+"B186",16,"Full feed","Male",21,944
+"B186",16,"Full feed","Male",28,1539
+"B186",16,"Full feed","Male",35,2193
+"B186",16,"Full feed","Male",42,2939
+"B187",16,"Full feed","Female",0,39
+"B187",16,"Full feed","Female",7,161
+"B187",16,"Full feed","Female",14,413
+"B187",16,"Full feed","Female",21,773
+"B187",16,"Full feed","Female",28,1287
+"B187",16,"Full feed","Female",35,1876
+"B187",16,"Full feed","Female",42,2366
+"B188",16,"Full feed","Male",0,43
+"B188",16,"Full feed","Male",7,179
+"B188",16,"Full feed","Male",14,502
+"B188",16,"Full feed","Male",21,966
+"B188",16,"Full feed","Male",28,1581
+"B188",16,"Full feed","Male",35,2279
+"B188",16,"Full feed","Male",42,3042
+"B189",16,"Full feed","Female",0,41
+"B189",16,"Full feed","Female",7,172
+"B189",16,"Full feed","Female",14,447
+"B189",16,"Full feed","Female",21,921
+"B189",16,"Full feed","Female",28,1492
+"B189",16,"Full feed","Female",35,2141
+"B189",16,"Full feed","Female",42,2749
+"B190",16,"Full feed","Male",0,43
+"B190",16,"Full feed","Male",7,197
+"B190",16,"Full feed","Male",14,552
+"B190",16,"Full feed","Male",21,1109
+"B190",16,"Full feed","Male",28,1809
+"B190",16,"Full feed","Male",35,2725
+"B190",16,"Full feed","Male",42,3368
+"B191",16,"Full feed","Female",0,42
+"B191",16,"Full feed","Female",7,178
+"B191",16,"Full feed","Female",14,478
+"B191",16,"Full feed","Female",21,980
+"B191",16,"Full feed","Female",28,1538
+"B191",16,"Full feed","Female",35,2277
+"B191",16,"Full feed","Female",42,2955
+"B192",16,"Full feed","Male",0,44
+"B192",16,"Full feed","Male",7,191
+"B192",16,"Full feed","Male",14,503
+"B192",16,"Full feed","Male",21,1037
+"B192",16,"Full feed","Male",28,1644
+"B192",16,"Full feed","Male",35,2358
+"B192",16,"Full feed","Male",42,3201
+"B193",17,"Limited early feed","Female",0,42
+"B193",17,"Limited early feed","Female",7,174
+"B193",17,"Limited early feed","Female",14,419
+"B193",17,"Limited early feed","Female",21,765
+"B193",17,"Limited early feed","Female",28,1333
+"B193",17,"Limited early feed","Female",35,2079
+"B193",17,"Limited early feed","Female",42,2712
+"B194",17,"Limited early feed","Male",0,41
+"B194",17,"Limited early feed","Male",7,175
+"B194",17,"Limited early feed","Male",14,409
+"B194",17,"Limited early feed","Male",21,758
+"B194",17,"Limited early feed","Male",28,1324
+"B194",17,"Limited early feed","Male",35,1980
+"B194",17,"Limited early feed","Male",42,2640
+"B195",17,"Limited early feed","Female",0,39
+"B195",17,"Limited early feed","Female",7,176
+"B195",17,"Limited early feed","Female",14,399
+"B195",17,"Limited early feed","Female",21,725
+"B195",17,"Limited early feed","Female",28,1237
+"B195",17,"Limited early feed","Female",35,1919
+"B195",17,"Limited early feed","Female",42,2592
+"B196",17,"Limited early feed","Male",0,44
+"B196",17,"Limited early feed","Male",7,191
+"B196",17,"Limited early feed","Male",14,435
+"B196",17,"Limited early feed","Male",21,876
+"B196",17,"Limited early feed","Male",28,1490
+"B196",17,"Limited early feed","Male",35,2263
+"B196",17,"Limited early feed","Male",42,3078
+"B197",17,"Limited early feed","Female",0,40
+"B197",17,"Limited early feed","Female",7,168
+"B197",17,"Limited early feed","Female",14,385
+"B197",17,"Limited early feed","Female",21,692
+"B197",17,"Limited early feed","Female",28,1242
+"B197",17,"Limited early feed","Female",35,1852
+"B197",17,"Limited early feed","Female",42,2495
+"B198",17,"Limited early feed","Male",0,44
+"B198",17,"Limited early feed","Male",7,195
+"B198",17,"Limited early feed","Male",14,441
+"B198",17,"Limited early feed","Male",21,852
+"B198",17,"Limited early feed","Male",28,1447
+"B198",17,"Limited early feed","Male",35,2252
+"B198",17,"Limited early feed","Male",42,3029
+"B199",17,"Limited early feed","Female",0,42
+"B199",17,"Limited early feed","Female",7,181
+"B199",17,"Limited early feed","Female",14,424
+"B199",17,"Limited early feed","Female",21,779
+"B199",17,"Limited early feed","Female",28,1358
+"B199",17,"Limited early feed","Female",35,2104
+"B199",17,"Limited early feed","Female",42,2803
+"B200",17,"Limited early feed","Male",0,43
+"B200",17,"Limited early feed","Male",7,181
+"B200",17,"Limited early feed","Male",14,406
+"B200",17,"Limited early feed","Male",21,758
+"B200",17,"Limited early feed","Male",28,1278
+"B200",17,"Limited early feed","Male",35,2004
+"B200",17,"Limited early feed","Male",42,2679
+"B201",17,"Limited early feed","Female",0,40
+"B201",17,"Limited early feed","Female",7,166
+"B201",17,"Limited early feed","Female",14,376
+"B201",17,"Limited early feed","Female",21,691
+"B201",17,"Limited early feed","Female",28,1137
+"B201",17,"Limited early feed","Female",35,1745
+"B201",17,"Limited early feed","Female",42,2348
+"B202",17,"Limited early feed","Male",0,43
+"B202",17,"Limited early feed","Male",7,197
+"B202",17,"Limited early feed","Male",14,441
+"B202",17,"Limited early feed","Male",21,847
+"B202",17,"Limited early feed","Male",28,1488
+"B202",17,"Limited early feed","Male",35,2247
+"B202",17,"Limited early feed","Male",42,3007
+"B203",17,"Limited early feed","Female",0,40
+"B203",17,"Limited early feed","Female",7,168
+"B203",17,"Limited early feed","Female",14,376
+"B203",17,"Limited early feed","Female",21,682
+"B203",17,"Limited early feed","Female",28,1217
+"B203",17,"Limited early feed","Female",35,1864
+"B203",17,"Limited early feed","Female",42,2398
+"B204",17,"Limited early feed","Male",0,44
+"B204",17,"Limited early feed","Male",7,199
+"B204",17,"Limited early feed","Male",14,469
+"B204",17,"Limited early feed","Male",21,915
+"B204",17,"Limited early feed","Male",28,1534
+"B204",17,"Limited early feed","Male",35,2330
+"B204",17,"Limited early feed","Male",42,3187
+"B205",18,"Full feed","Female",0,37
+"B205",18,"Full feed","Female",7,158
+"B205",18,"Full feed","Female",14,382
+"B205",18,"Full feed","Female",21,728
+"B205",18,"Full feed","Female",28,1208
+"B205",18,"Full feed","Female",35,1681
+"B205",18,"Full feed","Female",42,2275
+"B206",18,"Full feed","Male",0,44
+"B206",18,"Full feed","Male",7,195
+"B206",18,"Full feed","Male",14,567
+"B206",18,"Full feed","Male",21,1135
+"B206",18,"Full feed","Male",28,1800
+"B206",18,"Full feed","Male",35,2544
+"B206",18,"Full feed","Male",42,3278
+"B207",18,"Full feed","Female",0,42
+"B207",18,"Full feed","Female",7,175
+"B207",18,"Full feed","Female",14,442
+"B207",18,"Full feed","Female",21,851
+"B207",18,"Full feed","Female",28,1485
+"B207",18,"Full feed","Female",35,2100
+"B207",18,"Full feed","Female",42,2658
+"B208",18,"Full feed","Male",0,44
+"B208",18,"Full feed","Male",7,201
+"B208",18,"Full feed","Male",14,545
+"B208",18,"Full feed","Male",21,1067
+"B208",18,"Full feed","Male",28,1798
+"B208",18,"Full feed","Male",35,2627
+"B208",18,"Full feed","Male",42,3406
+"B209",18,"Full feed","Female",0,42
+"B209",18,"Full feed","Female",7,175
+"B209",18,"Full feed","Female",14,474
+"B209",18,"Full feed","Female",21,957
+"B209",18,"Full feed","Female",28,1473
+"B209",18,"Full feed","Female",35,2140
+"B209",18,"Full feed","Female",42,2927
+"B210",18,"Full feed","Male",0,45
+"B210",18,"Full feed","Male",7,192
+"B210",18,"Full feed","Male",14,515
+"B210",18,"Full feed","Male",21,1019
+"B210",18,"Full feed","Male",28,1662
+"B210",18,"Full feed","Male",35,2451
+"B210",18,"Full feed","Male",42,3042
+"B211",18,"Full feed","Female",0,41
+"B211",18,"Full feed","Female",7,164
+"B211",18,"Full feed","Female",14,436
+"B211",18,"Full feed","Female",21,812
+"B211",18,"Full feed","Female",28,1387
+"B211",18,"Full feed","Female",35,1932
+"B211",18,"Full feed","Female",42,2498
+"B212",18,"Full feed","Male",0,43
+"B212",18,"Full feed","Male",7,183
+"B212",18,"Full feed","Male",14,498
+"B212",18,"Full feed","Male",21,1020
+"B212",18,"Full feed","Male",28,1580
+"B212",18,"Full feed","Male",35,2312
+"B212",18,"Full feed","Male",42,3067
+"B213",18,"Full feed","Female",0,41
+"B213",18,"Full feed","Female",7,170
+"B213",18,"Full feed","Female",14,430
+"B213",18,"Full feed","Female",21,844
+"B213",18,"Full feed","Female",28,1389
+"B213",18,"Full feed","Female",35,1985
+"B213",18,"Full feed","Female",42,2594
+"B214",18,"Full feed","Male",0,40
+"B214",18,"Full feed","Male",7,175
+"B214",18,"Full feed","Male",14,450
+"B214",18,"Full feed","Male",21,914
+"B214",18,"Full feed","Male",28,1442
+"B214",18,"Full feed","Male",35,2164
+"B214",18,"Full feed","Male",42,2833
+"B215",18,"Full feed","Female",0,42
+"B215",18,"Full feed","Female",7,180
+"B215",18,"Full feed","Female",14,434
+"B215",18,"Full feed","Female",21,863
+"B215",18,"Full feed","Female",28,1390
+"B215",18,"Full feed","Female",35,2074
+"B215",18,"Full feed","Female",42,2639
+"B216",18,"Full feed","Male",0,43
+"B216",18,"Full feed","Male",7,184
+"B216",18,"Full feed","Male",14,476
+"B216",18,"Full feed","Male",21,994
+"B216",18,"Full feed","Male",28,1657
+"B216",18,"Full feed","Male",35,2309
+"B216",18,"Full feed","Male",42,2960
+"B217",19,"Full feed","Female",0,41
+"B217",19,"Full feed","Female",7,168
+"B217",19,"Full feed","Female",14,447
+"B217",19,"Full feed","Female",21,831
+"B217",19,"Full feed","Female",28,1360
+"B217",19,"Full feed","Female",35,2030
+"B217",19,"Full feed","Female",42,2662
+"B218",19,"Full feed","Male",0,42
+"B218",19,"Full feed","Male",7,186
+"B218",19,"Full feed","Male",14,497
+"B218",19,"Full feed","Male",21,987
+"B218",19,"Full feed","Male",28,1617
+"B218",19,"Full feed","Male",35,2301
+"B218",19,"Full feed","Male",42,3000
+"B219",19,"Full feed","Female",0,38
+"B219",19,"Full feed","Female",7,170
+"B219",19,"Full feed","Female",14,424
+"B219",19,"Full feed","Female",21,794
+"B219",19,"Full feed","Female",28,1323
+"B219",19,"Full feed","Female",35,1854
+"B219",19,"Full feed","Female",42,2462
+"B220",19,"Full feed","Male",0,42
+"B220",19,"Full feed","Male",7,182
+"B220",19,"Full feed","Male",14,484
+"B220",19,"Full feed","Male",21,945
+"B220",19,"Full feed","Male",28,1591
+"B220",19,"Full feed","Male",35,2298
+"B220",19,"Full feed","Male",42,2911
+"B221",19,"Full feed","Female",0,42
+"B221",19,"Full feed","Female",7,181
+"B221",19,"Full feed","Female",14,467
+"B221",19,"Full feed","Female",21,946
+"B221",19,"Full feed","Female",28,1533
+"B221",19,"Full feed","Female",35,2199
+"B221",19,"Full feed","Female",42,2869
+"B222",19,"Full feed","Male",0,43
+"B222",19,"Full feed","Male",7,194
+"B222",19,"Full feed","Male",14,537
+"B222",19,"Full feed","Male",21,1116
+"B222",19,"Full feed","Male",28,1773
+"B222",19,"Full feed","Male",35,2678
+"B222",19,"Full feed","Male",42,3430
+"B223",19,"Full feed","Female",0,39
+"B223",19,"Full feed","Female",7,173
+"B223",19,"Full feed","Female",14,421
+"B223",19,"Full feed","Female",21,850
+"B223",19,"Full feed","Female",28,1335
+"B223",19,"Full feed","Female",35,1993
+"B223",19,"Full feed","Female",42,2571
+"B224",19,"Full feed","Male",0,42
+"B224",19,"Full feed","Male",7,179
+"B224",19,"Full feed","Male",14,491
+"B224",19,"Full feed","Male",21,972
+"B224",19,"Full feed","Male",28,1611
+"B224",19,"Full feed","Male",35,2325
+"B224",19,"Full feed","Male",42,3072
+"B225",19,"Full feed","Female",0,43
+"B225",19,"Full feed","Female",7,175
+"B225",19,"Full feed","Female",14,487
+"B225",19,"Full feed","Female",21,933
+"B225",19,"Full feed","Female",28,1547
+"B225",19,"Full feed","Female",35,2225
+"B225",19,"Full feed","Female",42,2887
+"B226",19,"Full feed","Male",0,42
+"B226",19,"Full feed","Male",7,182
+"B226",19,"Full feed","Male",14,506
+"B226",19,"Full feed","Male",21,1029
+"B226",19,"Full feed","Male",28,1642
+"B226",19,"Full feed","Male",35,2366
+"B226",19,"Full feed","Male",42,3020
+"B227",19,"Full feed","Female",0,40
+"B227",19,"Full feed","Female",7,171
+"B227",19,"Full feed","Female",14,447
+"B227",19,"Full feed","Female",21,869
+"B227",19,"Full feed","Female",28,1422
+"B227",19,"Full feed","Female",35,2104
+"B227",19,"Full feed","Female",42,2750
+"B228",19,"Full feed","Male",0,43
+"B228",19,"Full feed","Male",7,180
+"B228",19,"Full feed","Male",14,491
+"B228",19,"Full feed","Male",21,1000
+"B228",19,"Full feed","Male",28,1618
+"B228",19,"Full feed","Male",35,2278
+"B228",19,"Full feed","Male",42,2988
+"B229",20,"Full feed","Female",0,41
+"B229",20,"Full feed","Female",7,181
+"B229",20,"Full feed","Female",14,468
+"B229",20,"Full feed","Female",21,948
+"B229",20,"Full feed","Female",28,1567
+"B229",20,"Full feed","Female",35,2242
+"B229",20,"Full feed","Female",42,2850
+"B230",20,"Full feed","Male",0,45
+"B230",20,"Full feed","Male",7,199
+"B230",20,"Full feed","Male",14,562
+"B230",20,"Full feed","Male",21,1147
+"B230",20,"Full feed","Male",28,1933
+"B230",20,"Full feed","Male",35,2733
+"B230",20,"Full feed","Male",42,3423
+"B231",20,"Full feed","Female",0,41
+"B231",20,"Full feed","Female",7,175
+"B231",20,"Full feed","Female",14,436
+"B231",20,"Full feed","Female",21,859
+"B231",20,"Full feed","Female",28,1395
+"B231",20,"Full feed","Female",35,1980
+"B231",20,"Full feed","Female",42,2608
+"B232",20,"Full feed","Male",0,44
+"B232",20,"Full feed","Male",7,193
+"B232",20,"Full feed","Male",14,535
+"B232",20,"Full feed","Male",21,1054
+"B232",20,"Full feed","Male",28,1807
+"B232",20,"Full feed","Male",35,2518
+"B232",20,"Full feed","Male",42,3322
+"B233",20,"Full feed","Female",0,43
+"B233",20,"Full feed","Female",7,189
+"B233",20,"Full feed","Female",14,489
+"B233",20,"Full feed","Female",21,990
+"B233",20,"Full feed","Female",28,1647
+"B233",20,"Full feed","Female",35,2329
+"B233",20,"Full feed","Female",42,3117
+"B234",20,"Full feed","Male",0,43
+"B234",20,"Full feed","Male",7,193
+"B234",20,"Full feed","Male",14,488
+"B234",20,"Full feed","Male",21,1000
+"B234",20,"Full feed","Male",28,1613
+"B234",20,"Full feed","Male",35,2343
+"B234",20,"Full feed","Male",42,3184
+"B235",20,"Full feed","Female",0,40
+"B235",20,"Full feed","Female",7,175
+"B235",20,"Full feed","Female",14,447
+"B235",20,"Full feed","Female",21,886
+"B235",20,"Full feed","Female",28,1410
+"B235",20,"Full feed","Female",35,2107
+"B235",20,"Full feed","Female",42,2755
+"B236",20,"Full feed","Male",0,43
+"B236",20,"Full feed","Male",7,197
+"B236",20,"Full feed","Male",14,526
+"B236",20,"Full feed","Male",21,1100
+"B236",20,"Full feed","Male",28,1744
+"B236",20,"Full feed","Male",35,2550
+"B236",20,"Full feed","Male",42,3268
+"B237",20,"Full feed","Female",0,40
+"B237",20,"Full feed","Female",7,171
+"B237",20,"Full feed","Female",14,442
+"B237",20,"Full feed","Female",21,828
+"B237",20,"Full feed","Female",28,1417
+"B237",20,"Full feed","Female",35,1982
+"B237",20,"Full feed","Female",42,2614
+"B238",20,"Full feed","Male",0,45
+"B238",20,"Full feed","Male",7,192
+"B238",20,"Full feed","Male",14,517
+"B238",20,"Full feed","Male",21,1060
+"B238",20,"Full feed","Male",28,1714
+"B238",20,"Full feed","Male",35,2479
+"B238",20,"Full feed","Male",42,3353
+"B239",20,"Full feed","Female",0,41
+"B239",20,"Full feed","Female",7,172
+"B239",20,"Full feed","Female",14,438
+"B239",20,"Full feed","Female",21,901
+"B239",20,"Full feed","Female",28,1456
+"B239",20,"Full feed","Female",35,2018
+"B239",20,"Full feed","Female",42,2736
+"B240",20,"Full feed","Male",0,46
+"B240",20,"Full feed","Male",7,207
+"B240",20,"Full feed","Male",14,574
+"B240",20,"Full feed","Male",21,1186
+"B240",20,"Full feed","Male",28,1945
+"B240",20,"Full feed","Male",35,2830
+"B240",20,"Full feed","Male",42,3582
